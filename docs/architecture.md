@@ -10,14 +10,11 @@ Payments on the board are testnet only. A member approves a request in their own
 
 ## Treasury
 
-The treasury is separate from the member board. It is designed so that no single person can move funds.
+The treasury is separate from the member board. It is planned as cold storage, monitored hands-on by its keeper. The final custody and treasury design is still being decided and is not final.
 
-- **2-of-3 initiation.** A transfer can be started only with a 2-of-3 approval from the designated offices.
-- **Hardware-key finish.** Completing a transfer requires a hardware key that stays offline. Those keys do not live on the application or treasury servers.
-- **72-hour anomaly lock.** Unusual activity triggers a 72-hour lock so funds cannot move while the event is reviewed.
-- **Watch-only watcher.** A separate watcher can observe activity and raise alarms. It cannot hold or use signing keys.
+Hybrid post-quantum protections are used around the app.
 
-This is a testnet design. No real money is in the treasury.
+This is a testnet design. Mainnet is off, and no real money is in the treasury.
 
 ## Fail-closed design
 
